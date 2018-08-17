@@ -7,6 +7,9 @@ Integer.valueOf(1)：在缓存中寻找是否存在1值；
 # 2018/8/7
 # 异步框架asyn4j的原理
 启动时调用init方法
+
+***
+
 public void init(){  
     if (!run){  
       run = true;  
@@ -248,3 +251,6 @@ publicvoid close(long waitTime){
 }  
 
  
+***
+
+***
